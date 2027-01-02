@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 232" width="960" height="232">
+<title>Hitch Lab — Useful little things.</title>
+<defs><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#304235" fill="none"/></pattern></defs>
+<style>@keyframes rise{0%{transform:translateY(12px);opacity:0}25%,70%{opacity:1}100%{transform:translateY(-21px);opacity:0}}@media(prefers-reduced-motion:no-preference){.b circle{animation:rise 3.6s ease-in-out infinite}}</style>
+<rect x="8" y="9" width="950" height="220" rx="19" fill="#849B77"/><rect x="2" y="2" width="950" height="220" rx="19" fill="#18271f" stroke="#849B77" stroke-width="2"/>
+<rect x="3" y="3" width="948" height="218" rx="18" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="50" y="54" font-size="17" font-weight="bold" letter-spacing="3.5" fill="#c4dc82">EVERYDAY TOOLS</text>
+<text x="44" y="139" font-size="87" font-weight="bold" letter-spacing="-4" fill="#ebf2da">Hitch Lab</text><text x="50" y="184" font-size="29" fill="#b9cead">Useful little things.</text></g>
+<g fill="none" stroke="#ebf2da" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M765 59H819M772 59V99L724 166Q711 189 738 189H846Q873 189 860 166L812 99V59" fill="#18271f"/>
+<path d="M761 130Q778 122 793 131T825 130L851 169Q858 180 844 180H740Q726 180 733 169Z" fill="#537b69" stroke="none"/>
+<path d="M751 156h13m-4-13h12m-1-13h9" stroke-width="3"/><path d="M701 68v24m-12-12h24M864 96v16m-8-8h16" stroke="#c4dc82" stroke-width="3"/></g>
+<g class="b"><circle cx="781" cy="148" r="5" fill="#c4dc82" style="animation-delay:-0.0s"/><circle cx="804" cy="158" r="7" fill="#c4dc82" style="animation-delay:-0.77s"/><circle cx="792" cy="125" r="4" fill="#c4dc82" style="animation-delay:-1.54s"/><circle cx="786" cy="88" r="5" fill="#c4dc82" style="animation-delay:-2.31s"/><circle cx="802" cy="66" r="4" fill="#c4dc82" style="animation-delay:-3.08s"/><circle cx="774" cy="45" r="3" fill="#c4dc82" style="animation-delay:-3.85s"/></g></svg>
